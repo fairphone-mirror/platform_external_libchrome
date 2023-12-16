@@ -529,6 +529,7 @@ cc_defaults {
         // icu_utf.cc:161,165 have -Wno-implicit-fallthrough.
         "-Wno-missing-field-initializers",
         "-Wno-unused-parameter",
+        "-Wno-deprecated-builtins",
     ],
 
     // Note: Although the generated header files are exported here, in building
